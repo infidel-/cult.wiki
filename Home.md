@@ -13,7 +13,7 @@ You can see a gameplay "video" (an animated gif showing the gameplay) [here](htt
 
 ## Changelog: ##
 
-  * [v5](http://www.in-fi-del.net/static/cult-05/index.html) - (20.07.2012) - latest stable release - [Manual\_v5](Manual_v5.md) [Changes\_v5](Changes_v5.md)
+  * [v5](http://www.in-fi-del.net/static/cult-05/index.html) - (20.07.2012) - latest stable release - [Manual](Manual.md) [Changes](Changes_v5.md)
   * [v4](http://www.in-fi-del.net/static/cult-04/index.html) - (08.08.2011) - stable release - [Manual\_v4](Manual_v4.md)
   * [v4pre2](http://www.in-fi-del.net/static/cult-04pre2/index.html) - (13.07.2011) - dev release, sects, canvas display, custom game, multiplayer - [Manual\_v4pre2](Manual_v4pre2.md)
   * [v4pre1](http://www.in-fi-del.net/static/cult-04pre1/index.html) - (22.09.2010) - dev release, save/load, new messages area, keyboard shortcuts, unique names - [Manual\_v4pre1](Manual_v4pre1.md)
