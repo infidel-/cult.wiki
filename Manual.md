@@ -126,7 +126,8 @@ During the game while being on map:
   * C - cults information
   * E - end turn
   * L - log
+  * M - manual
   * O - options dialog
   * S - sects management dialog
-  * Esc, M - main menu
+  * Esc - main menu
   * 1-3 - upgrade neophytes/adepts/start summoning ritual
