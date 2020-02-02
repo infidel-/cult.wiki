@@ -1,7 +1,7 @@
 # Evil Cult #
 
 A turn-based strategy game about building your cult of followers and trying to summon Elder God. Written in [Haxe](http://haxe.org)/Javascript. The game is played right in your browser, nothing needs to be installed.  
-You can try it [here](http://www.in-fi-del.net/static/cult/index.html). First-time players are advised to read the [Manual](Manual.md) before starting the game.
+You can try it [here](http://www.in-fi-del.net/static/cult/index.html). First-time players are advised to read the [Manual](Manual) before starting the game.
 
 You can see a gameplay "video" (an animated gif showing the gameplay) [here](http://www.in-fi-del.net/static/cult_animated.gif). Or you can watch some letsplays with commentary on my [Youtube channel](http://www.youtube.com/user/starinfidel).
 
