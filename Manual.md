@@ -125,6 +125,7 @@ During the game while being on map:
   * A - advanced map mode
   * C - cults information
   * E - end turn
+  * F - toggle fullscreen
   * L - log
   * M - manual
   * O - options dialog
