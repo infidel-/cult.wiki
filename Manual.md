@@ -36,11 +36,16 @@ Society's awareness is a very important statistic. The higher it is the harder i
 
 There are a few ways to win: you can convert all the nodes of the opposing cults, destroying their ability to operate, or you can complete the Final Ritual and bring about the unholy desires of the horror your cult worships. Keep in mind that if all cults except yours are paralyzed, you win the game! There is also a chance that an investigator will destroy last node of a last opposing cult leaving your cult alone. That also qualifies as a victory.
 
-### The Final Ritual ###
+### Rituals ###
+#### Ritual of Unveiling ####
 
-Priests are required to complete the Final Ritual.  While performing the Ritual, each priest generates one Ritual Point per turn, which goes into a pool of points needed for finishing the Ritual.  The Final Ritual needs 9 Ritual Points to be performed, so you can slow down another cult's completion of the Ritual by converting its priests, or speed yours up by making new priests of your own.
+Ritual of Unveiling is a cheaper mid-game ritual requiring only 5 virgins, 1 priest and 3 ritual points to complete. Upon completion, all origins of other cults will be revealed on the map. This one is very useful in a blitzkrieg game.
 
-Note that upon starting the Final Ritual, all other cults automatically declare war on your cult.  In addition, successful conversion of the _Origin_ of any cult working on their Final Ritual brings the Ritual to a halt and empties the pool of Ritual Points, forcing the cult to start over.
+#### The Final Ritual ####
+
+Three priests are required to complete the Final Ritual.  While performing the Ritual, each priest generates one ritual point per turn, which goes into a pool of points needed for finishing the Ritual. The Final Ritual needs 9 ritual points to be performed (6 on easy difficulty), so you can slow down another cult's completion of the ritual by converting its priests, or speed yours up by making new priests of your own.
+
+Note that upon starting the Final Ritual, all other cults automatically declare war on your cult. In addition, successful conversion of the _Origin_ of any cult working on their Final Ritual brings the ritual to a halt and empties the pool of ritual points, forcing the cult to start over.
 
 ### Opposing Cults ###
 
@@ -52,7 +57,7 @@ Don't forget that all of these rules also apply to the other three cults in play
 
 After a cult gains its first adept, there is a small chance each turn that an _investigator_ will become aware of its existence. Each cultist contributes to this number, with adepts modifier being higher than neophytes' and each priest contributing heavily.  Once an investigator is aware of a particular cult, he focuses on that one to the exclusion of all others.  His goal is simple: the destruction of the cult.
 
-When an investigator first becomes aware of a cult, his _willpower_ is low; he has not gained enough knowledge about the cult to be completely resolved in his mission.  Every turn afterwards the investigator is likely to gain a point of willpower, and with every 3 points he gains a new _level_.  If he reaches 3rd level, with 9 willpower points, he becomes unstoppable.  The cult cannot destroy him, only repair the damage he wreaks.
+When an investigator first becomes aware of a cult, his _willpower_ is low; he has not gained enough knowledge about the cult to be completely resolved in his mission.  Every turn afterwards the investigator is likely to gain a point of willpower, and with every 3 points he gains a new _level_.  If he reaches 3rd level, with 9 willpower points, he becomes unstoppable. The cult cannot destroy him, only repair the damage he wreaks.
 
 ### The Investigator's Blight ###
 
@@ -62,7 +67,7 @@ Once a Final Ritual begins, any investigator of that cult will focus on the high
 
 ### Destroying an Investigator ###
 
-Once an investigator becomes active, a cult must first find out just who he is.  This takes time dependent on the difficulty level of the game. You can decrease this time significantly using sects (on hard difficulty you are basically required to do so as the investigator will forever stay hidden and active destroying your cult over time). Once his identity is uncovered, adepts can spend two core resource points per turn to try and lower his willpower by a single point.  
+Once an investigator becomes active, a cult must first find out just who he is.  This takes time depending on the difficulty level of the game. You can decrease this time significantly using sects (on hard difficulty you are basically required to do so as the investigator will forever stay hidden and active destroying your cult over time). Once his identity is uncovered, adepts can spend two core resource points per turn to try and lower his willpower by a single point.  
 If an investigator's willpower is lowered to zero, they succumb to the overwhelming darkness and futility of their situation and are destroyed.  The elimination of an investigator gives a cult some breathing room, as it takes time before another picks up the scent of the cult.
 
 ### Hiding from an Investigator ###
@@ -83,15 +88,16 @@ Only neophytes and adepts can create sects for themselves. Priests are too busy 
 
 ### Tasks ###
 
-Each turn a sect with a task generates the amount of task points equal to its size. Those go towards completing the task. There are two kinds of tasks. One requires X amount of points to complete, then is finished. Upon completion the information about this task is added to the log. The other one is worked on each turn, the sect does something specific with the amount of task points generated. Keep in mind that on easy level some tasks are useless because the information is already known at start of the game. Also some tasks are optional while others are required to progress further into the game.
+Each turn a sect with a task generates the amount of task points equal to its size. Those go towards completing the task. There are two kinds of tasks. One requires X amount of points to complete, then is finished. Upon completion the information about this task is added to the log. The other one is worked on each turn, the sect does something specific with the amount of task points generated. Keep in mind that on easy difficulty some tasks are useless because the information is already known at start of the game. Also some tasks are optional while others are required to progress further into the game.
 
   * **Cult information** (level 1, 30 points) - gather general information about target cult. Displays the description of the cult in the cult information window and makes it significantly easier to conquer nodes of this cult.
   * **Node information** (level 1) - each turn this sect gathers information about visible nodes of target cult. The bigger the sect the greater amount of nodes will the information be gathered about. If information about specific node is not known, you don't know what level the node is (represented by "?" symbol) and don't know what resources you need to take it over. The chance to gain it is also reduced (you can still click it to try to conquer it).
   * **Cult resources** (level 1, 50 points) - gather information about the resources at target cult's disposal. The information goes into log.
   * **Search for investigator** (level 1, 50 points) - upon completion, the investigator is revealed and can be attacked using adepts. Keep in mind, that on normal difficulty the investigator will be revealed only 10 turns after he appears and on hard difficulty this won't happen at all!
   * **Confuse investigator** (level 1) - with each sect on this task the chance of investigator to kill any of your followers is decreased depending on sect level.
-  * **Sabotage ritual** (level 2) - try to sabotage the ritual performed by target cult. The sect requires 150 task points per each ritual point removed. Also the chance of that happening is lower than 100%. When successful, the ritual pool of target cult is decreased by the amount of successes.
-
+  * **Sabotage ritual** (level 2) - try to sabotage the ritual performed by target cult. The sect requires 150 task points per each ritual point removed. Also, the chance of that happening is lower than 100%. When successful, the ritual pool of target cult is decreased by the number of successes.
+ * **Sacrifice Sect** (level 2, 100 points) - sacrifices this sect to significantly reduce investigator willpower based on sect level. The sect is destroyed in the process. 
+ * **Harvest Sect** (level 2, 100 points) - harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
 
 ## Miscellaneous information ##
 
