@@ -1,7 +1,7 @@
 
 ## Introduction ##
 
-**Evil Cult** is a turn-based strategy of global conquest. You play as the leader of one of four cults whose goal is to summon the Elder God you worship or, barring that, to eliminate the other three cults' influence on the world. To do so, you must both recruit _priests_ and abduct _virgins_.  
+**Evil Cult** is a strategy board game of global conquest. You play as the leader of one of four cults whose goal is to summon the Elder God you worship or, barring that, to eliminate the other three cults' influence on the world. To do so, you must both recruit _priests_ and abduct _virgins_.  
 You can try to summon your Elder God when you have 3 priests and 9 virgins. The success of this endeavor is greatly dependent on society's _awareness_ of your actions. While you work on your goals, the other three cults are doing the same, gathering priests and virgins for their own nefarious goals.
 
 ## Cults ##
