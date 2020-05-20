@@ -39,11 +39,11 @@ There are a few ways to win: you can convert all the nodes of the opposing cults
 ### Rituals ###
 #### Ritual of Unveiling ####
 
-Ritual of Unveiling is a cheaper mid-game ritual requiring only 5 virgins, 1 priest and 3 ritual points to complete. Upon completion, all origins of other cults will be revealed on the map. This one is very useful in a blitzkrieg game.
+Ritual of Unveiling is a cheaper mid-game ritual requiring only 5 virgins, 1 priest and 3 ritual points to complete. Upon completion, all origins of other cults will be revealed on the map. This one is very useful in a blitzkrieg game. This ritual cannot fail on completion.
 
 #### The Final Ritual ####
 
-Three priests are required to complete the Final Ritual.  While performing the Ritual, each priest generates one ritual point per turn, which goes into a pool of points needed for finishing the Ritual. The Final Ritual needs 9 ritual points to be performed (6 on easy difficulty), so you can slow down another cult's completion of the ritual by converting its priests, or speed yours up by making new priests of your own.
+Three priests are required to complete the Final Ritual.  While performing the Ritual, each priest generates one ritual point per turn, which goes into a pool of points needed for finishing the Ritual. The Final Ritual needs 9 ritual points to be performed (6 on easy difficulty), so you can slow down another cult's completion of the ritual by converting its priests, or speed yours up by making new priests of your own. This ritual can fail on completion if the society awareness is high enough. In that case one of the cult's priests goes insane and is replaced by a fresh neophyte.
 
 Note that upon starting the Final Ritual, all other cults automatically declare war on your cult. In addition, successful conversion of the _Origin_ of any cult working on their Final Ritual brings the ritual to a halt and empties the pool of ritual points, forcing the cult to start over.
 
