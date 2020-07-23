@@ -90,14 +90,47 @@ Only neophytes and adepts can create sects for themselves. Priests are too busy 
 
 Each turn a sect with a task generates the amount of task points equal to its size. Those go towards completing the task. There are two kinds of tasks. One requires X amount of points to complete, then is finished. Upon completion the information about this task is added to the log. The other one is worked on each turn, the sect does something specific with the amount of task points generated. Keep in mind that on easy difficulty some tasks are useless because the information is already known at start of the game. Also some tasks are optional while others are required to progress further into the game.
 
-  * **Cult information** (level 1, 30 points) - gather general information about target cult. Displays the description of the cult in the cult information window and makes it significantly easier to conquer nodes of this cult.
-  * **Node information** (level 1) - each turn this sect gathers information about visible nodes of target cult. The bigger the sect the greater amount of nodes will the information be gathered about. If information about specific node is not known, you don't know what level the node is (represented by "?" symbol) and don't know what resources you need to take it over. The chance to gain it is also reduced (you can still click it to try to conquer it).
-  * **Cult resources** (level 1, 50 points) - gather information about the resources at target cult's disposal. The information goes into log.
-  * **Search for investigator** (level 1, 50 points) - upon completion, the investigator is revealed and can be attacked using adepts. Keep in mind, that on normal difficulty the investigator will be revealed only 10 turns after he appears and on hard difficulty this won't happen at all!
-  * **Confuse investigator** (level 1) - with each sect on this task the chance of investigator to kill any of your followers is decreased depending on sect level.
-  * **Sabotage ritual** (level 2) - try to sabotage the ritual performed by target cult. The sect requires 150 task points per each ritual point removed. Also, the chance of that happening is lower than 100%. When successful, the ritual pool of target cult is decreased by the number of successes.
- * **Sacrifice Sect** (level 2, 100 points) - sacrifices this sect to significantly reduce investigator willpower based on sect level. The sect is destroyed in the process. 
- * **Harvest Sect** (level 2, 100 points) - harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
+  * **Cult information** (level 1, 30 points) - Gather general information about target cult. Displays the description of the cult in the cult information window and makes it significantly easier to conquer nodes of this cult.
+  * **Node information** (level 1) - Each turn this sect gathers information about visible nodes of target cult. The bigger the sect the greater amount of nodes will the information be gathered about. If information about specific node is not known, you don't know what level the node is (represented by "?" symbol) and don't know what resources you need to take it over. The chance to gain it is also reduced (you can still click it to try to conquer it).
+  * **Cult resources** (level 1, 50 points) - Gather information about the resources at target cult's disposal. The information goes into log.
+  * **Search for investigator** (level 1, 50 points) - Upon completion, the investigator is revealed and can be attacked using adepts. Keep in mind, that on normal difficulty the investigator will be revealed only 10 turns after he appears and on hard difficulty this won't happen at all!
+  * **Confuse investigator** (level 1) - With each sect on this task the chance of investigator to kill any of your followers is decreased depending on sect level.
+  * **Sabotage ritual** (level 2) - Try to sabotage the ritual performed by target cult. The sect requires 150 task points per each ritual point removed. Also, the chance of that happening is lower than 100%. When successful, the ritual pool of target cult is decreased by the number of successes.
+ * **Sacrifice sect** (level 2, 100 points) - Sacrifices this sect to significantly reduce investigator willpower based on sect level. The sect is destroyed in the process. 
+ * **Harvest sect** (level 2, 100 points) - Harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
+ * **Search for artifacts** (level 2, Artifacts expansion) - When enabled, will make this sect focus on searching for the artifacts. Found artifacts will appear on game map for a limited time for all player cults.
+
+## Expansions and Game Flags
+
+### Artifacts of the Arcane ###
+
+This expansion brings the occult artifacts into the mix. Powerful mystic items, they must be found and activated to obtain their power. Upgrading adept into a priest will require having an artifact in your cult's storage. Artifacts have a level, from 1 to 3. This level will be used when calculating ritual points each turn when the ritual is active.
+
+To obtain an artifact, you need to find it first. Artifacts are searched for by sects when they gain level 2. When the task is active, each turn there is a chance of finding a random artifact. When the artifact is found, it appears on the map with a number showing how much turns it will stay there. If the artifact is not collected by clicking on its node (with the usual rules on needing an adjacent follower node), it disappears again.
+
+Upgrading the adept to a priest is done with the usual upgrade button. This action binds the artifact to the priest and activates it. Losing the priest will also remove this artifact from gameplay. There are four unique artifacts that may appear on the map. Each of them has a special effect which is enabled only when the artifact is active. The individual effects are not described in this manual.
+
+### Game Flags ###
+
+At the start new game menu you can select various game flags that change the behavior of the game. Some of the flags are tied to the expansions and will be activated automatically when the expansion is selected. Vice versa, deselecting the flag that is needed for an expansion will also remove the selection from the expansion. Currently, the game has the following flags implemented.
+
+#### No military blitz victory ####
+
+When this flag is on, you cannot win the game by simultaneously paralyzing all enemy cults.
+
+#### Devoted sects ####
+
+This flag enables the ability to pour resources into individual sects, setting the devoted status while there are resources available. When the flag is set, each sect will have a primary resource type chosen during the creation. In the sects information window you will see the button marked with this resource near the sect name. Clicking on the button will transfer a unit of this resource from the cult storage to the sect. If there are enough resources to make the sect devoted for at least one turn, the effect will be applied when this turn ends. The amount needed depends on the sect level. You cannot transfer the resources back into the cult storage.
+
+Having the devoted status effect will:
+
+  * Increase the sect's growth speed
+  * Increase the amount of task points generated by this sect
+  * Raise the minimal awareness of your cult
+
+#### Long rituals ####
+
+Significantly increases the amount of turns needed to perform all rituals.
 
 ## Miscellaneous information ##
 
@@ -134,7 +167,6 @@ During the game while being on map:
   * F - toggle fullscreen
   * L - log
   * M - manual
-  * O - options dialog
   * S - sects management dialog
   * Esc - main menu
   * 1-3 - upgrade neophytes/adepts/start summoning ritual
