@@ -1,7 +1,7 @@
 
 ## Introduction ##
 
-**Evil Cult** is a strategy board game of global conquest. You play as the leader of one of four cults whose goal is to summon the Elder God you worship or, barring that, to eliminate the other three cults' influence on the world. To do so, you must both recruit _priests_ and abduct _virgins_.  
+**Evil Cult** is a strategy board game of global conquest. You play as the leader of one of four cults whose goal is to summon the Elder God you worship or, barring that, to eliminate the other three cults' influence on the world. To do so, you must both rsacecruit _priests_ and abduct _virgins_.  
 You can try to summon your Elder God when you have 3 priests and 9 virgins. The success of this endeavor is greatly dependent on society's _awareness_ of your actions. While you work on your goals, the other three cults are doing the same, gathering priests and virgins for their own nefarious goals.
 
 ## Cults ##
@@ -96,9 +96,9 @@ Each turn a sect with a task generates the amount of task points equal to its si
   * **Search for investigator** (level 1, 50 points) - Upon completion, the investigator is revealed and can be attacked using adepts. Keep in mind, that on normal difficulty the investigator will be revealed only 10 turns after he appears and on hard difficulty this won't happen at all!
   * **Confuse investigator** (level 1) - With each sect on this task the chance of investigator to kill any of your followers is decreased depending on sect level.
   * **Sabotage ritual** (level 2) - Try to sabotage the ritual performed by target cult. The sect requires 150 task points per each ritual point removed. Also, the chance of that happening is lower than 100%. When successful, the ritual pool of target cult is decreased by the number of successes.
- * **Sacrifice sect** (level 2, 100 points) - Sacrifices this sect to significantly reduce investigator willpower based on sect level. The sect is destroyed in the process. 
- * **Harvest sect** (level 2, 100 points) - Harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
- * **Search for artifacts** (level 2, Artifacts expansion) - When enabled, will make this sect focus on searching for the artifacts. Found artifacts will appear on game map for a limited time for all player cults.
+  * **Sacrifice sect** (level 2, 100 points) - Sacrifices this sect to significantly reduce investigator willpower based on sect level. The sect is destroyed in the process. 
+  * **Harvest sect** (level 2, 100 points) - Harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
+  * **Search for artifacts** (level 2, Artifacts expansion) - When enabled, will make this sect focus on searching for the artifacts. Found artifacts will appear on game map for a limited time for all player cults.
 
 ## Expansions and Game Flags ##
 
