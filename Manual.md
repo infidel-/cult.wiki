@@ -100,7 +100,7 @@ Each turn a sect with a task generates the amount of task points equal to its si
  * **Harvest sect** (level 2, 100 points) - Harvest this sect for a chunk of resources based on sect level. The sect will also be destroyed.
  * **Search for artifacts** (level 2, Artifacts expansion) - When enabled, will make this sect focus on searching for the artifacts. Found artifacts will appear on game map for a limited time for all player cults.
 
-## Expansions and Game Flags
+## Expansions and Game Flags ##
 
 ### Artifacts of the Arcane ###
 
